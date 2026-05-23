@@ -1,0 +1,54 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+  font-family: Arial;
+}
+
+.todo-container{
+  background: #222;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 0 20px hotpink;
+}
+
+h1{
+  color: hotpink;
+  text-align: center;
+}
+
+.input-area{
+  display: flex;
+  gap: 10px;
+}
+
+input{
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button{
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: hotpink;
+  color: white;
+  cursor: pointer;
+}
+
+li{
+  background: #333;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
